@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "title": {
+    "en": "DSH session notifier",
+    "zh": "会话完成提醒"
+  },
+  "description": {
+    "en": "A format-1 index with one plugin: dsh-session-notifier.",
+    "zh": "只收录一个插件的 format-1 索引：dsh-session-notifier。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-session-notifier",
+      "title": {
+        "en": "Session notifier",
+        "zh": "会话完成提醒"
+      },
+      "description": {
+        "en": "Announce a finished DSH Session with an in-page toast, a soft chime, and a Windows notification.",
+        "zh": "任一会话完成任务后，用页面提示卡、提示音和系统通知提醒你；正看着的会话只响一声。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlNlc3Npb24gbm90aWZpZXIiPgogIDxwYXRoIGQ9Ik0xOCA0LjVjLTQuNDIgMC04IDMuNTgtOCA4djUuMWwtMi4yIDQuMDVjLS41LjkyLjE3IDIuMDUgMS4yMiAyLjA1aDE3Ljk2YzEuMDUgMCAxLjcyLTEuMTMgMS4yMi0yLjA1TDI2IDE3LjZ2LTUuMWMwLTQuNDItMy41OC04LTgtOHoiIGZpbGw9IiMyNDdiYmYiLz4KICA8cGF0aCBkPSJNMTUgMjUuNWEzIDMgMCAwIDAgNiAweiIgZmlsbD0iIzI0N2JiZiIvPgogIDxwYXRoIGQ9Ik0yMS40IDEwLjFsLTQuNTUgNC44NS0yLjI1LTIuMi0xLjUgMS41NSAzLjg1IDMuNzUgNi4wNS02LjR6IiBmaWxsPSIjZmZmZmZmIi8+Cjwvc3ZnPgo=",
+      "author": "freakyNikkie",
+      "metadata": {
+        "keywords": [
+          "dsh-plugin",
+          "notification",
+          "session",
+          "toast"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.7",
+          "publishTimestamp": 1796007813,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-0"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Session notifier">
+  <path d="M18 4.5c-4.42 0-8 3.58-8 8v5.1l-2.2 4.05c-.5.92.17 2.05 1.22 2.05h17.96c1.05 0 1.72-1.13 1.22-2.05L26 17.6v-5.1c0-4.42-3.58-8-8-8z" fill="#247bbf"/>
+  <path d="M15 25.5a3 3 0 0 0 6 0z" fill="#247bbf"/>
+  <path d="M21.4 10.1l-4.55 4.85-2.25-2.2-1.5 1.55 3.85 3.75 6.05-6.4z" fill="#ffffff"/>
+</svg>

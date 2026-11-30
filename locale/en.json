@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session notifier",
+    "description": "Announces a finished Session with a toast, a soft chime, and a desktop notification even when the page is in the background.",
+    "detail": "docs/DETAIL.md"
+  }
+}
