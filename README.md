@@ -1,4 +1,4 @@
-# dsh-session-notifier
+# dsh-session-done
 
 DSH Web 插件：任一会话完成任务后，用**提示卡 + 提示音 + 桌面通知**提醒你。
 

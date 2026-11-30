@@ -1,7 +1,7 @@
 {
-  "name": "dsh-session-notifier",
+  "name": "dsh-session-done",
   "version": "0.2.7",
-  "description": "Announce finished DSH Sessions with a toast, a soft chime, and a system notification.",
+  "description": "Announce finished DSH Sessions with an in-page toast, a soft chime, and a system notification.",
   "license": "MIT",
   "author": "freakyNikkie <qiecong@h-partners.com>",
   "type": "module",

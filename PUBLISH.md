@@ -23,18 +23,19 @@ npm publish               # 发布 0.2.7（publishConfig.access = public）
 发布后检查：
 
 ```bash
-npm view dsh-session-notifier version
+npm view dsh-session-done version
 ```
 
-包名 `dsh-session-notifier` 目前未被占用时才能发布；若已被占用，需要改成带作用域的名字
-（例如 `@freakyNikkie/dsh-session-notifier`），并同步改 `index.json` 里的 `name` 与 `versions`。
+包名：原名 `dsh-session-notifier` 在 npm 上已被别人占用（v1.0.3，也是个会话通知插件），
+所以改成了 `dsh-session-done`（2026-11-30 查证未被占用）。若哪天也被占，改成带作用域的
+`@<你的 npm 用户名>/dsh-session-done`，并同步改 `index.json` 里的 `name` 与 `cordis.patch.yml` 的 `name`。
 
 ## 2. 发布后用 jsDelivr 当索引源（可选，但推荐）
 
 包进了 npm 之后，`index.json` 自动可通过 CDN 访问，DSH 的 Discover 页可以直接把它加为索引源：
 
 ```
-https://cdn.jsdelivr.net/npm/dsh-session-notifier/index.json
+https://cdn.jsdelivr.net/npm/dsh-session-done/index.json
 ```
 
 在 **Plugins → Discover → Index sources** 里加上这一行，就能在市场里看到「会话完成提醒」并一键安装。
@@ -46,10 +47,10 @@ https://cdn.jsdelivr.net/npm/dsh-session-notifier/index.json
 提一个 PR、在列表里加一条即可（站点和 market 会在一天内自动同步）。前提是先有一个公开的源码仓库，
 所以顺序是：
 
-1. 在 GitHub 建一个公开仓库（例如 `dsh-session-notifier`），把本目录推上去（不要推 `node_modules`）；
+1. 在 GitHub 建一个公开仓库（例如 `dsh-session-done`），把本目录推上去（不要推 `node_modules`）；
 2. 仓库根放这份 README（市场会从中抓取介绍和截图）；
 3. 到 awesome-dsh-plugin 的 README 里加一条指向该仓库的条目，提 PR；
-4. 审核合并后，`dshmarket` 的搜索里就能搜到，安装命令是 `dsh plugin --profile web add dsh-session-notifier`。
+4. 审核合并后，`dshmarket` 的搜索里就能搜到，安装命令是 `dsh plugin --profile web add dsh-session-done`。
 
 ## 4. 收尾
 

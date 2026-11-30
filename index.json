@@ -5,12 +5,12 @@
     "zh": "会话完成提醒"
   },
   "description": {
-    "en": "A format-1 index with one plugin: dsh-session-notifier.",
-    "zh": "只收录一个插件的 format-1 索引：dsh-session-notifier。"
+    "en": "A format-1 index with one plugin: dsh-session-done.",
+    "zh": "只收录一个插件的 format-1 索引：dsh-session-done。"
   },
   "plugins": [
     {
-      "name": "dsh-session-notifier",
+      "name": "dsh-session-done",
       "title": {
         "en": "Session notifier",
         "zh": "会话完成提醒"
@@ -34,7 +34,7 @@
       "versions": [
         {
           "version": "0.2.7",
-          "publishTimestamp": 1796007813,
+          "publishTimestamp": 1796007956,
           "source": {
             "type": "npm"
           },
