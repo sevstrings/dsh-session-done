@@ -54,6 +54,8 @@ https://cdn.jsdelivr.net/npm/dsh-session-done/index.json
 
 ## 4. 收尾
 
+- 2026-11-30：`dsh-session-done@0.2.7` 已发布到 npm（账号 `7strings`，latest 标签指向 0.2.7）。
+  注册表里的 `0.0.0-stage` 是 npm 暂存发布留下的占位版本，不用管它。
 - 之后再发版：改 `package.json` 的 `version` → `npm publish` → 更新 `index.json` 里 `versions`
   的 `version` 与 `publishTimestamp`（`publishTimestamp` 是 Unix 秒）。
 - `index.json` 里的 `engines.dsh` 与 `package.json` 的 `engines.dsh` 保持一致。
